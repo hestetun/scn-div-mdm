@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>PayloadContent</key>
+	<array>
+		<dict>
+			<key>com.apple.EnergySaver.desktop.ACPower</key>
+			<dict>
+				<key>Automatic Restart On Power Loss</key>
+				<integer>1</integer>
+				<key>DarkWakeBackgroundTasks</key>
+				<integer>0</integer>
+				<key>Disk Sleep Timer</key>
+				<integer>0</integer>
+				<key>Display Sleep Timer</key>
+				<integer>0</integer>
+				<key>System Sleep Timer</key>
+				<integer>0</integer>
+				<key>Wake On LAN</key>
+				<integer>1</integer>
+			</dict>
+			<key>PayloadDescription</key>
+			<string>Disables system sleep (sleep 0) and configures desktop AC power settings for Nordisk Film Shortcut workstations.</string>
+			<key>PayloadDisplayName</key>
+			<string>Energy Saver</string>
+			<key>PayloadIdentifier</key>
+			<string>com.nordiskfilmshortcut.mdm.energysaver.mcx</string>
+			<key>PayloadType</key>
+			<string>com.apple.MCX</string>
+			<key>PayloadUUID</key>
+			<string>437882BA-2734-4380-BDBE-7693EAA63B85</string>
+			<key>PayloadVersion</key>
+			<integer>1</integer>
+		</dict>
+	</array>
+	<key>PayloadDescription</key>
+	<string>Desktop AC Energy Saver policy replacing Apple Business built-in Energy Saver for Nordisk Film Shortcut workstations (sets System Sleep Timer to 0).</string>
+	<key>PayloadDisplayName</key>
+	<string>SCN Workstation Energy</string>
+	<key>PayloadIdentifier</key>
+	<string>com.nordiskfilmshortcut.mdm.energysaver</string>
+	<key>PayloadOrganization</key>
+	<string>Nordisk Film Shortcut</string>
+	<key>PayloadRemovalDisallowed</key>
+	<true/>
+	<key>PayloadScope</key>
+	<string>System</string>
+	<key>PayloadType</key>
+	<string>Configuration</string>
+	<key>PayloadUUID</key>
+	<string>14849DCE-5477-4737-AF75-0CA981D7B623</string>
+	<key>PayloadVersion</key>
+	<integer>1</integer>
+</dict>
+</plist>
